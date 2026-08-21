@@ -1,0 +1,8 @@
+# Personal/licensed audio assets — keep these local, not in version control.
+# You have rights to play this track yourself; that doesn't necessarily mean
+# you have rights to redistribute it via a public GitHub repo. Ship the code,
+# not the track — anyone cloning the repo can drop in their own file per
+# Assets/README.md.
+Assets/*.mp3
+Assets/*.wav
+!Assets/README.md
