@@ -1,10 +1,8 @@
-# DangerRoom365
+# DangerRooM365
 
 **v1.0.2** · A native PowerShell + WPF adversary-emulation console for Microsoft 365 / Entra ID.
 
-DangerRoom365 runs five realistic, MITRE ATT&CK-mapped attack scenarios against your own isolated M365 test tenant, generating authentic Defender XDR / Unified Audit Log / Graph telemetry so you can practice detection engineering and incident response against real signal — not a slide deck.
-
-Inspired by the spirit of [SimuLand](https://simulandlabs.com), reimplemented as a self-contained, GUI-driven PowerShell framework focused specifically on Microsoft 365 / Entra ID.
+DangerRooM365 runs five realistic, MITRE ATT&CK-mapped attack scenarios against your own isolated M365 test tenant, generating authentic Defender XDR / Unified Audit Log / Graph telemetry so you can practice detection engineering and incident response against real signal — not a slide deck.
 
 ---
 
